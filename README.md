@@ -1,18 +1,23 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=32&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=540&height=60&lines=Hi%2C+I%27m+Naimur+Islam;MERN+Stack+%26+Blockchain+Developer" alt="Naimur Islam" />
+  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=32&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=640&height=60&lines=Hi%2C+I%27m+Naimur+Islam;Software+Developer+and+Engineer" alt="Naimur Islam" />
 </h1>
 
 <p align="center">
-  Building web applications with the MERN stack and exploring Blockchain.<br>
-  Open to collaborating on exciting open-source projects.
+  Software Developer &amp; Engineer building with the MERN stack and Blockchain.<br>
+  <img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=flat-square" alt="Open to work" />
 </p>
 
 ## About Me
 
-- 🔭 Currently building **MERN-stack** web applications and **Blockchain** projects.
-- 🌱 Learning **smart contracts** and **Web3** development.
-- 🤝 Open to collaborating on interesting **open-source** work.
-- 💬 Ask me about **JavaScript, React, Node.js, PHP**, or **MongoDB**.
+I'm a software developer and engineer who loves turning ideas into clean, working products — building web applications with the MERN stack and exploring Blockchain. Always learning, always shipping.
+
+- 💼 **Software Developer & Engineer** — MERN stack & Blockchain
+- 🌱 Currently learning **smart contracts** and **Web3** development
+- 🧩 I enjoy building for the web and contributing to open source
+- 🤝 Open to collaboration, freelance, and interesting projects
+- 💬 Ask me about **JavaScript, React, Node.js, PHP**, or **MongoDB**
+- 📫 Reach me at **naimurislam707@gmail.com** or **[naimurislam.com](https://naimurislam.com)**
+- ⚡ Fun fact: JavaScript was created in just 10 days.
 
 ## Tech Stack
 
@@ -42,12 +47,6 @@
   <img src="https://ghchart.rshah.org/58A6FF/TheOnlyNaimur" alt="Contribution chart" />
 </p>
 
-## Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
-</p>
-
 ## Connect with Me
 
 <p align="center">
@@ -63,4 +62,10 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=TheOnlyNaimur&label=Profile%20views&color=58A6FF&style=flat" alt="Profile views" />
+</p>
+
+## Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
 </p>
