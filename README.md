@@ -31,23 +31,23 @@ I'm a software developer and engineer who loves turning ideas into clean, workin
 ## GitHub Stats
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheOnlyNaimur&theme=tokyonight" alt="Profile details" />
+  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheOnlyNaimur&theme=tokyonight" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com?user=TheOnlyNaimur&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheOnlyNaimur&theme=tokyonight" alt="GitHub stats" />
+  <img width="42%" src="https://streak-stats.demolab.com?user=TheOnlyNaimur&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheOnlyNaimur&theme=tokyonight" alt="GitHub stats" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheOnlyNaimur&theme=tokyonight" alt="Most committed language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TheOnlyNaimur&theme=tokyonight&utcOffset=6" alt="Productive time" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TheOnlyNaimur&theme=tokyonight" alt="Most committed language" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TheOnlyNaimur&theme=tokyonight&utcOffset=6" alt="Productive time" />
 </p>
 
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58A6FF/TheOnlyNaimur" alt="Contribution chart" />
+  <img src="https://ghchart.rshah.org/196127/TheOnlyNaimur" alt="Contribution chart" />
 </p>
 
 ## Connect with Me
