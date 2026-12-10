@@ -62,5 +62,5 @@
 </p>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=TheOnlyNaimur&icon=0&color=1" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=TheOnlyNaimur&label=Profile%20views&color=58A6FF&style=flat" alt="Profile views" />
 </p>
