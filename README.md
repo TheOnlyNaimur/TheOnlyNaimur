@@ -5,6 +5,9 @@
 <p align="center">
   Software Developer &amp; Engineer building across multiple stacks — web, mobile, backend, and blockchain.<br>
   <img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=flat-square" alt="Open to work" />
+  <a href="https://naimurislam.me"><img src="https://img.shields.io/badge/Portfolio-naimurislam.me-58A6FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Collaborate-blueviolet?style=flat-square" alt="Open to collaborate" />
+  <a href="https://www.linkedin.com/in/naimurislamnavid/"><img src="https://img.shields.io/badge/Contact-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Contact" /></a>
 </p>
 
 ## About Me
