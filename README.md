@@ -3,19 +3,19 @@
 </h1>
 
 <p align="center">
-  Software Developer &amp; Engineer building with the MERN stack and Blockchain.<br>
+  Software Developer &amp; Engineer building across multiple stacks — web, mobile, backend, and blockchain.<br>
   <img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=flat-square" alt="Open to work" />
 </p>
 
 ## About Me
 
-I'm a software developer and engineer who loves turning ideas into clean, working products — building web applications with the MERN stack and exploring Blockchain. Always learning, always shipping.
+I'm a software developer and engineer who loves turning ideas into clean, working products. I work across multiple stacks — frontend, backend, databases, and mobile — and I'm currently exploring Blockchain.
 
-- 💼 **Software Developer & Engineer** — MERN stack & Blockchain
+- 💼 **Software Developer & Engineer** — full-stack, multi-language
 - 🌱 Currently learning **smart contracts** and **Web3** development
-- 🧩 I enjoy building for the web and contributing to open source
+- 🧩 I enjoy building end-to-end products with the right tools for the job
 - 🤝 Open to collaboration, freelance, and interesting projects
-- 💬 Ask me about **JavaScript, React, Node.js, PHP**, or **MongoDB**
+- 💬 Ask me about **JavaScript, TypeScript, React, Node.js, Python, PHP**, or **databases**
 - 📫 Reach me at **naimurislam707@gmail.com** or **[naimurislam.com](https://naimurislam.com)**
 - ⚡ Fun fact: JavaScript was created in just 10 days.
 
