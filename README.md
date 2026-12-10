@@ -16,7 +16,7 @@ I'm a software developer and engineer who loves turning ideas into clean, workin
 - 🧩 I enjoy building end-to-end products with the right tools for the job
 - 🤝 Open to collaboration, freelance, and interesting projects
 - 💬 Ask me about **JavaScript, TypeScript, React, Node.js, Python, PHP**, or **databases**
-- 📫 Reach me at **naimurislam707@gmail.com** or **[naimurislam.com](https://naimurislam.com)**
+- 📫 Reach me at **naimurislam707@gmail.com** or **[naimurislam.me](https://naimurislam.me)**
 - ⚡ Fun fact: JavaScript was created in just 10 days.
 
 ## Tech Stack
@@ -57,7 +57,7 @@ I'm a software developer and engineer who loves turning ideas into clean, workin
   <a href="https://instagram.com/naim_ur1"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="48" alt="Instagram" /></a>
   <a href="https://discord.gg/845231927849385984"><img src="https://skillicons.dev/icons?i=discord&theme=dark" height="48" alt="Discord" /></a>
   <a href="mailto:naimurislam707@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="48" alt="Email" /></a>
-  <a href="https://naimurislam.com"><img src="https://cdn.simpleicons.org/googlechrome" height="48" alt="Website" /></a>
+  <a href="https://naimurislam.me"><img src="https://cdn.simpleicons.org/googlechrome" height="48" alt="Website" /></a>
 </p>
 
 <p align="center">
